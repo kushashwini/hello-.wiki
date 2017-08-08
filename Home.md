@@ -1,0 +1,3 @@
+Welcome to the hello- wiki!
+Hope all will good for future and humanity will live..
+Kindness leads to the worlds .....
